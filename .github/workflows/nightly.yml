@@ -17,7 +17,7 @@ permissions:
 jobs:
   test:
     name: ${{ matrix.project }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
       # One red browser must not cancel the others - you want all four answers.
